@@ -1,0 +1,118 @@
+body{
+    background-color: #171717;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header{
+    margin: 20px;
+    display: flex;
+    gap: 50px;
+}
+
+.headerH1{
+    font-size:60px;
+    color: white;
+}
+
+.bacrBanner{
+    background-image: url(./banner-img.png);
+    background-size: cover;
+    background-position: center;
+    height: 900px;
+}
+
+.text{
+    display: flex;
+    justify-content: center;
+}
+
+.textP{
+    margin-top:10px ;
+    color: white;
+    max-width: 1400px;
+    font-size: 25px;
+}
+
+.hero1{
+    margin-top: 100px ;
+}
+
+.blockHero{
+    display: flex;
+    justify-content: right;
+    gap: 300px;
+}
+
+.hero1H1{
+    color: white;
+    font-size: 70px;
+}
+.block1{
+    display: flex;
+    margin-left: 200px;
+}
+
+
+.hero1Img{
+    width: 700px;
+    height: 600px;
+}
+
+.heroP1{
+    max-width: 700px;
+    margin-top: 20px;
+    color: white;
+    font-size: 25px;
+}
+
+
+.hero2{
+    margin-top: 100px;
+}
+
+.hero2H1{
+    color: white;
+    font-size: 70px;
+    text-align: center;
+}
+
+.block2{
+    display: flex;
+    margin-left: 200px;
+}
+
+
+.hero2P{
+    color: white;
+    max-width: 700px;
+    font-size: 25px;
+    margin-top: 50px;
+}
+
+.hero3H1{
+    color: white;
+    font-size: 70px;
+    text-align: center;
+}
+
+.block3{
+    display: flex;
+    margin-left: 200px;
+    gap: 50px;
+}
+
+.heroImg{
+    width: 700px;
+}
+
+.hero3P{
+    color: white;
+    max-width: 700px;
+    font-size: 25px;
+    margin-top: 50px;
+}
